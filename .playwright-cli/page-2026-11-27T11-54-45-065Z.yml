@@ -1,0 +1,222 @@
+- generic [active] [ref=f5e1]:
+  - link "Skip to the calculator" [ref=f5e2] [cursor=pointer]:
+    - /url: "#calc"
+  - banner [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - link "FLINT TECHNOLOGIES" [ref=f5e5] [cursor=pointer]:
+        - /url: ./
+        - generic [ref=f5e6]:
+          - generic [ref=f5e7]: FLINT
+          - generic [ref=f5e8]: TECHNOLOGIES
+      - navigation "Main" [ref=f5e9]:
+        - link "How it works" [ref=f5e10] [cursor=pointer]:
+          - /url: "#how"
+        - button "አማርኛ" [ref=f5e11] [cursor=pointer]
+  - main [ref=f5e12]:
+    - generic [ref=f5e14]:
+      - heading "Website payback calculator" [level=1] [ref=f5e15]
+      - paragraph [ref=f5e16]: See when extra profit could cover the cost of your website, using your own numbers over 36 months. The answer may be “not yet”.
+      - paragraph [ref=f5e17]: No sign-up. Your figures are calculated on your device.
+    - generic [ref=f5e18]:
+      - group "Business type" [ref=f5e19]:
+        - generic [ref=f5e21]:
+          - generic [ref=f5e22] [cursor=pointer]:
+            - radio "Café and restaurant" [checked] [ref=f5e23]
+            - generic [ref=f5e24]: Café and restaurant
+          - generic [ref=f5e25] [cursor=pointer]:
+            - radio "Retail and distribution" [ref=f5e26]
+            - generic [ref=f5e27]: Retail and distribution
+          - generic [ref=f5e28] [cursor=pointer]:
+            - radio "Construction" [ref=f5e29]
+            - generic [ref=f5e30]: Construction
+          - generic [ref=f5e31] [cursor=pointer]:
+            - radio "Trade and manufacturing" [ref=f5e32]
+            - generic [ref=f5e33]: Trade and manufacturing
+          - generic [ref=f5e34] [cursor=pointer]:
+            - radio "Logistics" [ref=f5e35]
+            - generic [ref=f5e36]: Logistics
+          - generic [ref=f5e37] [cursor=pointer]:
+            - radio "Dealership and real estate" [ref=f5e38]
+            - generic [ref=f5e39]: Dealership and real estate
+          - generic [ref=f5e40] [cursor=pointer]:
+            - radio "Legal and consulting" [ref=f5e41]
+            - generic [ref=f5e42]: Legal and consulting
+          - generic [ref=f5e43] [cursor=pointer]:
+            - radio "Tours and hotels" [ref=f5e44]
+            - generic [ref=f5e45]: Tours and hotels
+      - generic [ref=f5e46]:
+        - generic [ref=f5e47]:
+          - heading "Your numbers" [level=2] [ref=f5e48]
+          - paragraph [ref=f5e49]: Starting numbers are made-up examples, not industry averages. Replace them with yours. Amounts are in the currency you choose. Treat taxes the same way throughout, and leave out VAT you collect on sales.
+          - generic [ref=f5e50]:
+            - generic [ref=f5e51]: Currency
+            - combobox "Currency" [ref=f5e52]:
+              - option "ETB · Ethiopian Birr" [selected]
+              - option "USD · US Dollar"
+              - option "EUR · Euro"
+              - option "GBP · British Pound"
+              - option "AED · United Arab Emirates Dirham"
+          - group "Level of detail" [ref=f5e53]:
+            - button "Simple" [pressed] [ref=f5e55] [cursor=pointer]
+            - button "Advanced" [ref=f5e56] [cursor=pointer]
+          - generic [ref=f5e57]:
+            - group "Costs" [ref=f5e58]:
+              - generic [ref=f5e60]:
+                - generic [ref=f5e61]: Cost to build the website
+                - generic [ref=f5e62]:
+                  - generic [ref=f5e63]: ETB
+                  - textbox "Cost to build the website" [ref=f5e64]: 40,000
+              - generic [ref=f5e65]:
+                - generic [ref=f5e66]: Monthly running cost
+                - generic [ref=f5e67]:
+                  - generic [ref=f5e68]: ETB
+                  - textbox "Monthly running cost" [ref=f5e69]: 1,500
+                - paragraph [ref=f5e70]: Hosting, upkeep and extra staff time.
+            - group "Value of each sale" [ref=f5e71]:
+              - generic [ref=f5e73]:
+                - generic [ref=f5e74]: Average amount per visit or order
+                - generic [ref=f5e75]:
+                  - generic [ref=f5e76]: ETB
+                  - textbox "Average amount per visit or order" [ref=f5e77]: "800"
+              - generic [ref=f5e78]:
+                - generic [ref=f5e79]: Margin after direct costs
+                - generic [ref=f5e80]:
+                  - spinbutton "Margin after direct costs" [ref=f5e81]: "35"
+                  - generic [ref=f5e82]: "%"
+                - paragraph [ref=f5e83]: Allow for delivery, returns and cancellations. Leave out payment fees.
+            - group "Visitors" [ref=f5e84]:
+              - generic [ref=f5e86]:
+                - generic [ref=f5e87]: Extra unpaid visitors a month
+                - textbox "Extra unpaid visitors a month" [ref=f5e89]: "300"
+                - paragraph [ref=f5e90]: Only visitors the website adds, once it is established.
+              - generic [ref=f5e91]:
+                - generic [ref=f5e92]: Sales for every 100 visitors
+                - spinbutton "Sales for every 100 visitors" [ref=f5e94]: "2"
+                - paragraph [ref=f5e95]: Not sure? Keep the example and test it later.
+            - generic [ref=f5e96]:
+              - heading "We are also assuming" [level=3] [ref=f5e97]
+              - generic [ref=f5e98]:
+                - term [ref=f5e99]: Months from first visit to sale
+                - definition [ref=f5e100]: "0"
+                - term [ref=f5e101]: Sales that are truly new
+                - definition [ref=f5e102]: 70%
+                - term [ref=f5e103]: Months to reach full traffic
+                - definition [ref=f5e104]: "6"
+                - term [ref=f5e105]: Monthly ad spend
+                - definition [ref=f5e106]: ETB 0
+                - term [ref=f5e107]: Cost of one ad visit
+                - definition [ref=f5e108]: ETB 30
+                - term [ref=f5e109]: Payment fee on each sale
+                - definition [ref=f5e110]: 0%
+                - term [ref=f5e111]: Months until you are paid
+                - definition [ref=f5e112]: "0"
+                - term [ref=f5e113]: Repeat sales per active customer a month
+                - definition [ref=f5e114]: "0.5"
+                - term [ref=f5e115]: Customers still active next month
+                - definition [ref=f5e116]: 80%
+                - term [ref=f5e117]: Most extra sales you can handle a month
+                - definition [ref=f5e118]: "300"
+                - term [ref=f5e119]: Money actually saved each month
+                - definition [ref=f5e120]: ETB 0
+              - button "Change these in Advanced" [ref=f5e121] [cursor=pointer]
+          - generic [ref=f5e122]:
+            - button "Reset to example" [ref=f5e123] [cursor=pointer]
+            - button "Copy link" [ref=f5e124] [cursor=pointer]
+          - status
+        - region [ref=f5e126]:
+          - generic [ref=f5e127]:
+            - heading "Your result" [level=2] [ref=f5e128]
+            - paragraph [ref=f5e129]: Café and restaurant. You are viewing example numbers.
+            - paragraph [ref=f5e130]: Pays back in about 25 months
+            - paragraph [ref=f5e131]: This is when total cash stops being negative and stays that way through month 36.
+          - status [ref=f5e132]
+          - generic [ref=f5e133]:
+            - generic [ref=f5e134]:
+              - generic [ref=f5e135]:
+                - term [ref=f5e136]: Cash position after 36 months
+                - definition [ref=f5e137]: ETB 29,195
+              - generic [ref=f5e138]:
+                - term [ref=f5e139]: Return on all money spent
+                - definition [ref=f5e140]: 31%
+              - generic [ref=f5e141]:
+                - term [ref=f5e142]: Extra sales in 36 months
+                - definition [ref=f5e143]: "440"
+            - list
+            - generic [ref=f5e144]:
+              - heading "Total cash over 36 months" [level=3] [ref=f5e145]
+              - list [ref=f5e146]:
+                - listitem [ref=f5e147]: Conservative
+                - listitem [ref=f5e148]: Expected
+                - listitem [ref=f5e149]: Optimistic
+              - img "Line chart of total cash for three scenarios. The same figures are in the table below." [ref=f5e151]
+              - group [ref=f5e152]:
+                - generic "Show monthly figures" [ref=f5e153] [cursor=pointer]
+            - generic [ref=f5e154]:
+              - heading "Three scenarios" [level=3] [ref=f5e155]
+              - table [ref=f5e157]:
+                - rowgroup [ref=f5e158]:
+                  - row [ref=f5e159]:
+                    - columnheader [ref=f5e160]
+                    - columnheader "Payback" [ref=f5e161]
+                    - columnheader "After 36 months" [ref=f5e162]
+                - rowgroup [ref=f5e163]:
+                  - row [ref=f5e164]:
+                    - rowheader "Conservative" [ref=f5e165]
+                    - cell "Not within 36 months" [ref=f5e166]
+                    - cell "−ETB 44,722" [ref=f5e167]
+                  - row [ref=f5e168]:
+                    - rowheader "Expected" [ref=f5e169]
+                    - cell "24.8 months" [ref=f5e170]
+                    - cell "ETB 29,195" [ref=f5e171]
+                  - row [ref=f5e172]:
+                    - rowheader "Optimistic" [ref=f5e173]
+                    - cell "14 months" [ref=f5e174]
+                    - cell "ETB 127,751" [ref=f5e175]
+              - paragraph [ref=f5e176]: Conservative uses 50% of unpaid visitors and 80% of your sales rate. Optimistic uses 150% and 120%, up to a 100% sales rate. These are test cases, not probabilities.
+            - generic [ref=f5e177]:
+              - heading "What would need to be true?" [level=3] [ref=f5e178]
+              - text: I want payback within (months)
+              - spinbutton "I want payback within (months)" [ref=f5e179]: "12"
+              - paragraph [ref=f5e180]: To pay back within 12 months, you would need about 662 extra unpaid visitors a month at full traffic. You entered 300.
+              - paragraph [ref=f5e181]: All other assumptions stay the same. Ask yourself whether this number is realistic.
+            - generic [ref=f5e182]:
+              - heading "What changes the result most" [level=3] [ref=f5e183]
+              - list [ref=f5e184]:
+                - listitem [ref=f5e185]:
+                  - generic [ref=f5e186]: Customer retention
+                  - generic [ref=f5e187]: ETB 168,613
+                - listitem [ref=f5e190]:
+                  - generic [ref=f5e191]: Margin
+                  - generic [ref=f5e192]: ETB 49,278
+                - listitem [ref=f5e195]:
+                  - generic [ref=f5e196]: Extra unpaid visitors a month
+                  - generic [ref=f5e197]: ETB 49,278
+              - paragraph [ref=f5e200]: Each input is moved 20% down and up, one at a time. Percentages stop at 100%. The figure is the gap in cash after 36 months.
+            - generic [ref=f5e201]:
+              - group [ref=f5e202]:
+                - generic "All assumptions used" [ref=f5e203] [cursor=pointer]
+              - paragraph [ref=f5e204]: Build cost is treated as paid up front. Payment delay moves order profit as a whole.
+            - paragraph [ref=f5e205]: This is an estimate based on your assumptions. It is not a guarantee or financial advice. It ignores inflation and the time value of money.
+            - generic [ref=f5e206]:
+              - button "Check my numbers with Flint" [ref=f5e207] [cursor=pointer]
+              - button "Save as PDF" [ref=f5e208] [cursor=pointer]
+    - generic [ref=f5e210]:
+      - heading "How the result is worked out" [level=2] [ref=f5e211]
+      - list [ref=f5e212]:
+        - listitem [ref=f5e213]: We estimate extra visitors for each month, then the sales they could bring. We count only the share you say is truly new.
+        - listitem [ref=f5e214]: Sales are delayed by your sales cycle, limited by your capacity, and followed by any repeat sales. Profit arrives after your payment delay.
+        - listitem [ref=f5e215]: We subtract running costs and ads, add real savings, and keep a running cash total that starts with the build cost.
+        - listitem [ref=f5e216]: Payback is shown only when the total reaches zero and stays there through month 36. Part months are estimated.
+  - contentinfo [ref=f5e217]:
+    - generic [ref=f5e218]:
+      - generic [ref=f5e219]:
+        - img "Flint Technologies" [ref=f5e220]
+        - paragraph [ref=f5e221]: Where transformation begins.
+      - paragraph
+      - paragraph [ref=f5e222]:
+        - link "How it works" [ref=f5e223] [cursor=pointer]:
+          - /url: "#how"
+        - link "Privacy" [ref=f5e224] [cursor=pointer]:
+          - /url: ./privacy.html
+  - link "Pays back in about 25 months" [ref=f5e225] [cursor=pointer]:
+    - /url: "#results"
